@@ -1,0 +1,37 @@
+.navbar-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-title {
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.navbar-center {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  margin-right: 60px;
+}
+
+.navbar-tabs {
+  min-height: 40px;
+}
+
+.navbar-tab {
+  min-height: 40px;
+  text-transform: none;
+}
+
+.navbar-darkmode {
+  font-size: 20px;
+}
+
+
+.navbar-tab:hover {
+  color: #1976d2;         
+  transform: scale(1.05); 
+  transition: all 0.2s ease-in-out;
+}

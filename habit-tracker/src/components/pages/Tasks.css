@@ -1,0 +1,156 @@
+/* === Gesamte Seite === */
+.tasks-page {
+  background-color: #f5f6fa;
+  min-height: 100vh;
+  padding: 40px 120px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* === Header Card === */
+/* === Grundseite === */
+.tasks-page {
+  background-color: #f5f6fa;
+  min-height: 100vh;
+  padding: 40px 120px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* === Header Card === */
+.tasks-header-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden; /* sorgt für runde Ecken oben und unten */
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  margin-bottom: 25px;
+}
+
+/* Blauer Balken oben */
+.tasks-header-bar {
+  background-color: #1976d2;
+  color: #ffffff;
+  position: relative;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Titel im Balken – zentriert */
+.tasks-header-bar-title {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.3px;
+  margin: 0;
+}
+
+/* Avatar rechts oben */
+.tasks-header-avatar {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  background: #ffffff;
+  color: #1976d2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.tasks-header-avatar:hover {
+  transform: translateY(-50%) scale(1.05);
+}
+
+/* Weißer Body unten */
+.tasks-header-body {
+  background: #ffffff;
+  padding: 16px 20px;
+}
+
+/* Untertitel */
+.tasks-subtitle {
+  color: #2f3640;
+  font-size: 16px;
+  opacity: 0.95;
+  margin: 0;
+}
+
+
+/* === Task Cards === */
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.task-card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px !important;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* === Floating Action Button === */
+.add-task-fab {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* === Dialog Styling === */
+.MuiDialogTitle-root {
+  font-weight: 600;
+}
+
+.MuiDialogContent-root {
+  min-width: 300px;
+}
+
+.MuiDialogActions-root {
+  padding-right: 20px;
+  padding-bottom: 15px;
+}
+
+.task-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.task-description {
+  color: #555;
+  font-size: 14px;
+  opacity: 0.9;
+  white-space: pre-line;
+  margin-left: 4px;
+}
+
+
+
